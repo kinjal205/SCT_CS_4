@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Keylogger</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <div class="container">
+
+    <h1> Keylogger </h1>
+
+    <p class="tiny">
+      Only record when you give explicit consent. Use responsibly.
+    </p>
+
+    <div class="meta">
+      <div>
+        Session ID: <span id="sessionId" class="accent">not started</span>
+      </div>
+      <div>
+        Recorded chars: <span id="charCount">0</span>
+      </div>
+    </div>
+
+    <div class="controls">
+      <button id="startBtn" class="btn">Start Recording</button>
+      <button id="stopBtn" class="btn danger" disabled>Stop &amp; Save</button>
+
+      <input id="userName" type="text" placeholder="Your name (optional)" class="input-short" />
+
+      <label class="consent-note">
+        <input type="checkbox" id="consentCheck" />
+        I give explicit consent to record this typing session.
+      </label>
+    </div>
+
+    <textarea id="typingArea" placeholder="Type here when recording is started..." disabled></textarea>
+
+    <div class="logbox" id="logBox">
+      Ready. Check consent and press Start Recording to begin.
+    </div>
+
+    <footer>
+      <div class="tiny">
+        Do not use on others' devices without permission.
+      </div>
+    </footer>
+
+  </div>
+
+  <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

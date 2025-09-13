@@ -1,0 +1,157 @@
+:root {
+  --bg: #000000;        /* black */
+  --accent: #00ff66;    /* bright green */
+  --muted: #222;
+  --text: #e7ffe9;
+}
+
+/* Global styles */
+html, body {
+  height: 100%;
+  margin: 0;
+  font-family: Inter, Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.8; 
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Container */
+.container {
+  max-width: 960px;
+  margin: 48px auto;
+  padding: 36px;
+  background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+  border-radius: 14px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.65);
+  display: flex;
+  flex-direction: column;
+  gap: 20px; 
+}
+
+/* Headings */
+h1 {
+  color: var(--accent);
+  margin: 0;
+  font-size: 28px;
+  letter-spacing: 0.4px;
+}
+
+/* Small text */
+p,
+.tiny {
+  color: #cfeedf;
+  margin-bottom: 12px;
+}
+
+/* Meta info */
+.meta {
+  font-size: 13px;
+  color: #9ef0c9;
+  display: flex;
+  gap: 18px;
+  align-items: center;
+  padding-top: 6px;
+  padding-bottom: 6px;
+  border-radius: 8px;
+}
+.meta > div {
+  line-height: 1.8;
+}
+
+/* Controls row */
+.controls {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  flex-wrap: wrap;
+  padding: 8px 6px;
+  background: rgba(255,255,255,0.01);
+  border-radius: 8px;
+}
+
+/* Buttons */
+.btn {
+  background: transparent;
+  border: 2px solid var(--accent);
+  color: var(--accent);
+  padding: 10px 16px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 700;
+  font-size: 14px;
+}
+.btn.danger {
+  border-color: #ff4d4d;
+  color: #ff8080;
+}
+.btn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+/* Input */
+.input-short {
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid var(--muted);
+  background: #070707;
+  color: var(--text);
+  min-width: 200px;
+}
+
+/* Consent note */
+.consent-note {
+  font-size: 13px;
+  color: #9ef0c9;
+  background: rgba(0,255,102,0.03);
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid rgba(0,255,102,0.06);
+}
+
+/* Textarea */
+textarea {
+  width: 100%;
+  height: 320px;
+  background: #060606;
+  color: var(--text);
+  border: 1px solid var(--muted);
+  padding: 18px;
+  border-radius: 10px;
+  font-size: 15px;
+  resize: vertical;
+  box-sizing: border-box;
+  line-height: 1.8;
+}
+
+/* Logbox */
+.logbox {
+  background: #040404;
+  border: 1px dashed #0a0a0a;
+  padding: 14px;
+  border-radius: 10px;
+  color: #aafcc9;
+  max-height: 220px;
+  overflow: auto;
+  font-family: monospace;
+  font-size: 13px;
+}
+
+/* Footer */
+footer .tiny {
+  margin-top: 6px;
+  color: #84d7b0;
+}
+
+/* Accent text */
+.accent { color: var(--accent); font-weight: 700; }
+
+/* Responsive */
+@media (max-width: 600px) {
+  .container { margin: 20px; padding: 18px; gap: 14px; }
+  h1 { font-size: 20px; }
+  .controls { gap: 10px; }
+  .input-short { min-width: 120px; width: 100%; }
+  textarea { height: 240px; padding: 12px; }
+}

@@ -1,0 +1,130 @@
+---
+Timestamp: 2025-09-13 08:57:58 UTC
+SessionID: 1757753864944
+User: kinjal
+Content:
+i am kinjal varmora
+
+---
+Timestamp: 2025-09-13 08:58:13 UTC
+SessionID: 1757753887403
+User: kinjal
+Content:
+i am kinjal varmora
+
+
+
+---
+Timestamp: 2025-09-13 09:07:41 UTC
+SessionID: 1757754454736
+User: kinjal
+Content:
+i am varmora kinajl
+
+---
+Timestamp: 2025-09-13 09:08:21 UTC
+SessionID: 1757754493004
+User: kinjal
+Content:
+i am varmora kinjal
+
+---
+Timestamp: 2025-09-13 09:09:37 UTC
+SessionID: 1757754551767
+User: kinjal
+Content:
+i am currently pursuing IMBA cyber security at gujarat university.
+
+---
+Timestamp: 2025-09-13 09:11:17 UTC
+SessionID: 1757754661088
+User: kinjal varmora
+Content:
+
+
+---
+Timestamp: 2025-09-13 09:12:52 UTC
+SessionID: 1757754747132
+User: kinjal varmora
+Content:
+I am currently pursuing IMBA in cyber security at gujarat university.
+
+---
+Timestamp: 2025-09-13 16:26:31 UTC
+SessionID: 1757780784516
+User: kinjal
+Content:
+i am varmora kinjal
+
+---
+Timestamp: 2025-09-13 16:31:48 UTC
+SessionID: 1757781100956
+User: kinjal
+Content:
+i am kinjal varmora
+
+---
+Timestamp: 2025-09-13 16:36:08 UTC
+SessionID: 1757781359782
+User: Kinjal Varmora
+Content:
+This is my task 4
+
+---
+Timestamp: 2025-09-13 16:44:35 UTC
+SessionID: 1757781855205
+User: kinjal
+Content:
+this is my final task of internship
+
+---
+Timestamp: 2025-09-13 16:45:05 UTC
+SessionID: 1757781897943
+User: kinjal
+Content:
+i am kinjal varmora
+
+---
+Timestamp: 2025-09-13 16:45:37 UTC
+SessionID: 1757781930662
+User: kinjal
+Content:
+i am kinjal varmora
+
+
+---
+Timestamp: 2025-09-13 16:46:13 UTC
+SessionID: 1757781967658
+User: kinjal
+Content:
+i am kinjal varmora
+
+
+---
+Timestamp: 2025-09-13 16:46:44 UTC
+SessionID: 1757781998717
+User: kinjal
+Content:
+i am kinjal
+
+---
+Timestamp: 2025-09-13 16:47:24 UTC
+SessionID: 1757782041454
+User: kinjal
+Content:
+
+
+---
+Timestamp: 2025-09-13 16:49:09 UTC
+SessionID: 1757782133688
+User: Kinjal Varmora
+Content:
+This is my final task of internship.
+
+---
+Timestamp: 2025-09-13 16:51:41 UTC
+SessionID: 1757782284419
+User: Kinjal Varmora
+Content:
+This is my final task of internship.
+
